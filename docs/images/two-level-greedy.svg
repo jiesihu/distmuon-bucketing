@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img">
+<title>Two levels: first-fit buckets, greedy trial load</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#63758b"/></marker></defs>
+<rect width="1100" height="430" fill="#ffffff"/>
+<text x="30" y="37" font-family="Arial, sans-serif" font-size="25" fill="#172b46" font-weight="700" text-anchor="start">Two levels: first-fit buckets, greedy trial load</text>
+<text x="30" y="64" font-family="Arial, sans-serif" font-size="15" fill="#63758b" font-weight="400" text-anchor="start">No NS matrix is split by the bucket policy; estimated owners are not runtime owners</text>
+<rect x="30" y="95" width="290" height="105" rx="8" fill="#eff6ff"/>
+<text x="46" y="125" font-family="Arial, sans-serif" font-size="19" fill="#2563eb" font-weight="700" text-anchor="start">1. Ordered parameters</text>
+<text x="46" y="152" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">Sort by largest legal task</text>
+<text x="46" y="175" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">Descending; stable name tie-break</text>
+<path d="M323,147 L362,147" fill="none" stroke="#63758b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="370" y="95" width="330" height="105" rx="8" fill="#eff6ff"/>
+<text x="386" y="125" font-family="Arial, sans-serif" font-size="19" fill="#2563eb" font-weight="700" text-anchor="start">2. Try B0, B1, ...</text>
+<text x="386" y="152" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">Add the whole parameter</text>
+<text x="386" y="175" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">Revisit earlier buckets first</text>
+<path d="M703,147 L742,147" fill="none" stroke="#63758b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="750" y="95" width="320" height="105" rx="8" fill="#eff6ff"/>
+<text x="766" y="125" font-family="Arial, sans-serif" font-size="19" fill="#2563eb" font-weight="700" text-anchor="start">3. Estimate the trial bucket</text>
+<text x="766" y="152" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">Tasks: largest cost first</text>
+<text x="766" y="175" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">Next task → least-loaded rank</text>
+<path d="M910,204 L910,247" fill="none" stroke="#63758b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="750" y="255" width="320" height="135" rx="8" fill="#eff6ff"/>
+<text x="766" y="285" font-family="Arial, sans-serif" font-size="19" fill="#2563eb" font-weight="700" text-anchor="start">4. Peak ≤ capacity?</text>
+<text x="766" y="312" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">Yes: retain membership</text>
+<text x="766" y="335" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">No: try the next bucket</text>
+<text x="766" y="358" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">No fit: create a new bucket</text>
+<rect x="30" y="255" width="650" height="135" rx="8" fill="#e7f6f3"/>
+<text x="46" y="285" font-family="Arial, sans-serif" font-size="19" fill="#0d9488" font-weight="700" text-anchor="start">After composition</text>
+<text x="46" y="312" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">Place Local vectors by communication-weighted quota.</text>
+<text x="46" y="335" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">Run native FlexShard for actual owners and the final score.</text>
+<text x="46" y="358" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">Execute the selected recipe using the existing runtime.</text>
+<path d="M746,323 L687,323" fill="none" stroke="#63758b" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

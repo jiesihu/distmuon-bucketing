@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" role="img">
+<title>Bucket membership controls the available parallel work</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#63758b"/></marker></defs>
+<rect width="1100" height="420" fill="#ffffff"/>
+<text x="30" y="37" font-family="Arial, sans-serif" font-size="25" fill="#172b46" font-weight="700" text-anchor="start">Bucket membership controls the available parallel work</text>
+<text x="30" y="64" font-family="Arial, sans-serif" font-size="15" fill="#63758b" font-weight="400" text-anchor="start">Example structure: reduced-depth Kimi, 9 layers / 14 routed experts</text>
+<text x="30" y="105" font-family="Arial, sans-serif" font-size="18" fill="#172b46" font-weight="700" text-anchor="start">Original layer-oriented recipe</text>
+<rect x="30" y="122" width="108" height="88" rx="8" fill="#eff6ff"/>
+<text x="46" y="152" font-family="Arial, sans-serif" font-size="19" fill="#2563eb" font-weight="700" text-anchor="start">B0</text>
+<text x="46" y="179" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">D[0]</text>
+<rect x="147" y="122" width="108" height="88" rx="8" fill="#eff6ff"/>
+<text x="163" y="152" font-family="Arial, sans-serif" font-size="19" fill="#2563eb" font-weight="700" text-anchor="start">B1</text>
+<text x="163" y="179" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">D[1,2]</text>
+<rect x="264" y="122" width="108" height="88" rx="8" fill="#e7f6f3"/>
+<text x="280" y="152" font-family="Arial, sans-serif" font-size="19" fill="#0d9488" font-weight="700" text-anchor="start">B2</text>
+<text x="280" y="179" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">E[1,2]</text>
+<rect x="381" y="122" width="108" height="88" rx="8" fill="#eff6ff"/>
+<text x="397" y="152" font-family="Arial, sans-serif" font-size="19" fill="#2563eb" font-weight="700" text-anchor="start">B3</text>
+<text x="397" y="179" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">D[3,4]</text>
+<rect x="498" y="122" width="108" height="88" rx="8" fill="#e7f6f3"/>
+<text x="514" y="152" font-family="Arial, sans-serif" font-size="19" fill="#0d9488" font-weight="700" text-anchor="start">B4</text>
+<text x="514" y="179" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">E[3,4]</text>
+<rect x="615" y="122" width="108" height="88" rx="8" fill="#eff6ff"/>
+<text x="631" y="152" font-family="Arial, sans-serif" font-size="19" fill="#2563eb" font-weight="700" text-anchor="start">B5</text>
+<text x="631" y="179" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">D[5,6]</text>
+<rect x="732" y="122" width="108" height="88" rx="8" fill="#e7f6f3"/>
+<text x="748" y="152" font-family="Arial, sans-serif" font-size="19" fill="#0d9488" font-weight="700" text-anchor="start">B6</text>
+<text x="748" y="179" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">E[5,6]</text>
+<rect x="849" y="122" width="108" height="88" rx="8" fill="#eff6ff"/>
+<text x="865" y="152" font-family="Arial, sans-serif" font-size="19" fill="#2563eb" font-weight="700" text-anchor="start">B7</text>
+<text x="865" y="179" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">D[7,8]</text>
+<rect x="966" y="122" width="108" height="88" rx="8" fill="#e7f6f3"/>
+<text x="982" y="152" font-family="Arial, sans-serif" font-size="19" fill="#0d9488" font-weight="700" text-anchor="start">B8</text>
+<text x="982" y="179" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">E[7,8]</text>
+<text x="30" y="245" font-family="Arial, sans-serif" font-size="18" fill="#172b46" font-weight="700" text-anchor="start">Policy: cross-layer membership, compatible redistribution domains</text>
+<rect x="30" y="262" width="250" height="92" rx="8" fill="#eff6ff"/>
+<text x="46" y="292" font-family="Arial, sans-serif" font-size="19" fill="#2563eb" font-weight="700" text-anchor="start">Bucket 0</text>
+<text x="46" y="319" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">Redistributed tasks</text>
+<text x="46" y="342" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">+ fixed-rank Local work</text>
+<rect x="296" y="262" width="250" height="92" rx="8" fill="#eff6ff"/>
+<text x="312" y="292" font-family="Arial, sans-serif" font-size="19" fill="#2563eb" font-weight="700" text-anchor="start">Bucket 1</text>
+<text x="312" y="319" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">Redistributed tasks</text>
+<text x="312" y="342" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">+ fixed-rank Local work</text>
+<rect x="562" y="262" width="250" height="92" rx="8" fill="#eff6ff"/>
+<text x="578" y="292" font-family="Arial, sans-serif" font-size="19" fill="#2563eb" font-weight="700" text-anchor="start">Bucket 2</text>
+<text x="578" y="319" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">Redistributed tasks</text>
+<text x="578" y="342" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">+ fixed-rank Local work</text>
+<rect x="828" y="262" width="250" height="92" rx="8" fill="#eff6ff"/>
+<text x="844" y="292" font-family="Arial, sans-serif" font-size="19" fill="#2563eb" font-weight="700" text-anchor="start">Bucket 3</text>
+<text x="844" y="319" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">Redistributed tasks</text>
+<text x="844" y="342" font-family="Arial, sans-serif" font-size="16" fill="#172b46" font-weight="400" text-anchor="start">+ fixed-rank Local work</text>
+<text x="30" y="390" font-family="Arial, sans-serif" font-size="16" fill="#63758b" font-weight="400" text-anchor="start">D = non-routed parameters; E = routed experts. Layer labels do not constrain the policy.</text>
+</svg>

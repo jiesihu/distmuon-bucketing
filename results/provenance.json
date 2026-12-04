@@ -1,0 +1,81 @@
+{
+  "native_engine": "2e030e15207754d102cff6dc28a8141391917370",
+  "sources": [
+    {
+      "artifact": "measured.csv",
+      "source": "results/revision23/device/all-model-performance.csv",
+      "source_sha256": "3c2356f52c466bd1f1eec04ee0a4ad8cdca9f59f8671865827543919219ff6ab"
+    },
+    {
+      "artifact": "kimi-bucket-ns.csv",
+      "source": "results/revision22/device/bucket-local-redistributed.csv",
+      "source_sha256": "112dbc18cb5436d001872a49ed3297b0fa036010aabcf5948c07f048663008eb"
+    },
+    {
+      "artifact": "multimodel-simulation.csv",
+      "source": "results/multimodel-20261204/summary.csv",
+      "source_sha256": "e3e17dac60fdc4f9262787fa4fecf9e69ab04bacdbde2b2bf6b1b5b82e2c07f1"
+    },
+    {
+      "artifact": "fixtures/kimi-e14-l9.json",
+      "source": "results/revision21/plans/kimi-e14-l9/count-18.json",
+      "source_sha256": "278f7a24a0e5747b108bc2f0eb3975c47cc79c3941d8ded814ed681e93966fa4"
+    },
+    {
+      "artifact": "fixtures/kimi-e14-l9.json",
+      "source": "results/revision21/plans/kimi-e14-l9/count-5.json",
+      "source_sha256": "72654e6816218628ed4209401ef613ca3b0497304a1f66fcda295b7173582954"
+    },
+    {
+      "artifact": "fixtures/kimi-e14-l9.json",
+      "source": "results/revision21/plans/kimi-e14-l9/count-6.json",
+      "source_sha256": "e972ebf4df14a933a415c84c6638bd5df6b5886d7eb2fb9eb71119421822b0a2"
+    },
+    {
+      "artifact": "fixtures/kimi-e14-l9.json",
+      "source": "results/revision21/plans/kimi-e14-l9/count-9.json",
+      "source_sha256": "a47de238d0d2a30c839fdaebf55422b40757000be95111b40ddcbca12aa3bf4b"
+    },
+    {
+      "artifact": "fixtures/deepseek-e16-l19-ep8.json",
+      "source": "results/revision21/plans/deepseek-e16-l19-ep8/count-10.json",
+      "source_sha256": "87e1bd711292ca32c0bc0055496928c9ef80c9fc449828a50c47a6967e4bab99"
+    },
+    {
+      "artifact": "fixtures/deepseek-e16-l19-ep8.json",
+      "source": "results/revision21/plans/deepseek-e16-l19-ep8/count-13.json",
+      "source_sha256": "77d6249e443fe59ea90743a1e43449a79246627d5692b1b6978b396ef0aea153"
+    },
+    {
+      "artifact": "fixtures/deepseek-e16-l19-ep8.json",
+      "source": "results/revision21/plans/deepseek-e16-l19-ep8/count-19.json",
+      "source_sha256": "e1d7e33b5151451813e2e39a975a7bfebd4463e9413955fe4a2398474a156ef6"
+    },
+    {
+      "artifact": "fixtures/deepseek-e16-l19-ep8.json",
+      "source": "results/revision21/plans/deepseek-e16-l19-ep8/count-38.json",
+      "source_sha256": "bcc467ca82dceec29a554eef41ab174b4bdb81cbb99249aabc23bb938d5597cf"
+    },
+    {
+      "artifact": "distmuon_bucketing/redistributed.py",
+      "source": "scripts/revision18/redistributed_ffd.py",
+      "source_sha256": "9b81a21a3597c5e3e06337f1f7b17ca591a16cfb6a66d4a4ce936650a2e4f39a"
+    },
+    {
+      "artifact": "distmuon_bucketing/local.py",
+      "source": "scripts/revision19/local_assignment.py",
+      "source_sha256": "bd07388cebd5cc7b10f991c4ebed8bfebeb041ad5eb92eea90534e853c0fe771"
+    }
+  ],
+  "public_sha256": {
+    "results/kimi-bucket-ns.csv": "2341a26ac39748b118a3ad3fad26916199c31c767f97006b8917c1807582504c",
+    "results/measured.csv": "0c9bf759905ca8ece300ae7e1de9e9a597f1e141bd2d99b7399757c4c116a0f9",
+    "results/multimodel-simulation.csv": "4a5d6c57c2dc0efb6306ca379b7f2bb2fa93aa3cc33d4d8bac097a8e6937295b",
+    "results/fixtures/deepseek-e16-l19-ep8.json": "05d5ca6057df0495f6642851f0afbd51ffed7516014e11243d05506cf2271108",
+    "results/fixtures/kimi-e14-l9.json": "47b3e3c1aa084fe516f24440227d4b049da3448dbd430e48139e63bad4575902",
+    "distmuon_bucketing/local.py": "bd07388cebd5cc7b10f991c4ebed8bfebeb041ad5eb92eea90534e853c0fe771",
+    "distmuon_bucketing/policy.py": "c96e37697264ef3a6961d3b558562695f9e03b1c1c7686cbe582b18261afad17",
+    "distmuon_bucketing/redistributed.py": "9b81a21a3597c5e3e06337f1f7b17ca591a16cfb6a66d4a4ce936650a2e4f39a",
+    "distmuon_bucketing/__init__.py": "e5a33ad486c8d3e2eaca615830db7f47e1fa48e615348d2153bc9c7415aeedee"
+  }
+}

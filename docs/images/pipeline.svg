@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" role="img">
+<title>The runtime keeps dependency and buffer-reuse boundaries</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#63758b"/></marker></defs>
+<rect width="1100" height="360" fill="#ffffff"/>
+<text x="30" y="37" font-family="Arial, sans-serif" font-size="25" fill="#172b46" font-weight="700" text-anchor="start">The runtime keeps dependency and buffer-reuse boundaries</text>
+<text x="30" y="64" font-family="Arial, sans-serif" font-size="15" fill="#63758b" font-weight="400" text-anchor="start">Conceptual dependency diagram; widths do not represent measured durations</text>
+<text x="30" y="128" font-family="Arial, sans-serif" font-size="18" fill="#172b46" font-weight="700" text-anchor="start">Transfer</text>
+<text x="30" y="228" font-family="Arial, sans-serif" font-size="18" fill="#172b46" font-weight="700" text-anchor="start">Compute</text>
+<rect x="160" y="95" width="255" height="65" rx="8" fill="#eff6ff"/>
+<text x="176" y="125" font-family="Arial, sans-serif" font-size="19" fill="#2563eb" font-weight="700" text-anchor="start">A: input all-to-all</text>
+<rect x="160" y="195" width="255" height="65" rx="8" fill="#e7f6f3"/>
+<text x="176" y="225" font-family="Arial, sans-serif" font-size="19" fill="#0d9488" font-weight="700" text-anchor="start">L: Local NS + update</text>
+<rect x="500" y="195" width="255" height="65" rx="8" fill="#eff6ff"/>
+<text x="516" y="225" font-family="Arial, sans-serif" font-size="19" fill="#2563eb" font-weight="700" text-anchor="start">N: redistributed NS</text>
+<rect x="830" y="95" width="235" height="65" rx="8" fill="#fff4e5"/>
+<text x="846" y="125" font-family="Arial, sans-serif" font-size="19" fill="#b45309" font-weight="700" text-anchor="start">R: return + update</text>
+<path d="M420,128 L495,220" fill="none" stroke="#63758b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M420,228 L493,228" fill="none" stroke="#63758b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M760,228 L825,128" fill="none" stroke="#63758b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="456" y="165" font-family="Arial, sans-serif" font-size="15" fill="#63758b" font-weight="400" text-anchor="start">input ready</text>
+<text x="790" y="195" font-family="Arial, sans-serif" font-size="15" fill="#63758b" font-weight="400" text-anchor="start">NS done</text>
+<text x="30" y="305" font-family="Arial, sans-serif" font-size="17" fill="#172b46" font-weight="400" text-anchor="start">A may overlap L. Neighboring input/return may overlap compute when queue order permits.</text>
+<text x="30" y="333" font-family="Arial, sans-serif" font-size="16" fill="#63758b" font-weight="400" text-anchor="start">A reused transport slot must wait for its prior return/update to finish. Local-only buckets bound prefetch.</text>
+</svg>

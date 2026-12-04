@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="460" viewBox="0 0 1100 460" role="img">
+<title>Backfill fills idle rank capacity without raising the peak</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#63758b"/></marker></defs>
+<rect width="1100" height="460" fill="#ffffff"/>
+<text x="30" y="37" font-family="Arial, sans-serif" font-size="25" fill="#172b46" font-weight="700" text-anchor="start">Backfill fills idle rank capacity without raising the peak</text>
+<text x="30" y="64" font-family="Arial, sans-serif" font-size="15" fill="#63758b" font-weight="400" text-anchor="start">Two ranks; reference K = 3; total cost = 480; fixed average A = 80</text>
+<text x="30" y="110" font-family="Arial, sans-serif" font-size="21" fill="#172b46" font-weight="700" text-anchor="start">B0</text>
+<text x="30" y="137" font-family="Arial, sans-serif" font-size="15" fill="#63758b" font-weight="400" text-anchor="start">Accepted peak / capacity: 100</text>
+<text x="30" y="180" font-family="Arial, sans-serif" font-size="15" fill="#172b46" font-weight="400" text-anchor="start">Rank 0</text>
+<rect x="95" y="157" width="235.0" height="34" rx="8" fill="#2563eb"/>
+<text x="105" y="180" font-family="Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="400" text-anchor="start">R1: 100</text>
+<text x="30" y="235" font-family="Arial, sans-serif" font-size="15" fill="#172b46" font-weight="400" text-anchor="start">Rank 1</text>
+<rect x="95" y="212" width="211.5" height="34" rx="8" fill="#2563eb"/>
+<text x="105" y="235" font-family="Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="400" text-anchor="start">R2: 90</text>
+<text x="390" y="110" font-family="Arial, sans-serif" font-size="21" fill="#172b46" font-weight="700" text-anchor="start">B1</text>
+<text x="390" y="137" font-family="Arial, sans-serif" font-size="15" fill="#63758b" font-weight="400" text-anchor="start">Accepted peak / capacity: 80</text>
+<text x="390" y="180" font-family="Arial, sans-serif" font-size="15" fill="#172b46" font-weight="400" text-anchor="start">Rank 0</text>
+<rect x="455" y="157" width="188.0" height="34" rx="8" fill="#2563eb"/>
+<text x="465" y="180" font-family="Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="400" text-anchor="start">R3: 80</text>
+<text x="390" y="235" font-family="Arial, sans-serif" font-size="15" fill="#172b46" font-weight="400" text-anchor="start">Rank 1</text>
+<rect x="455" y="212" width="164.5" height="34" rx="8" fill="#2563eb"/>
+<text x="465" y="235" font-family="Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="400" text-anchor="start">R4: 70</text>
+<text x="750" y="110" font-family="Arial, sans-serif" font-size="21" fill="#172b46" font-weight="700" text-anchor="start">B2</text>
+<text x="750" y="137" font-family="Arial, sans-serif" font-size="15" fill="#63758b" font-weight="400" text-anchor="start">Accepted peak / capacity: 80</text>
+<text x="750" y="180" font-family="Arial, sans-serif" font-size="15" fill="#172b46" font-weight="400" text-anchor="start">Rank 0</text>
+<rect x="815" y="157" width="141.0" height="34" rx="8" fill="#2563eb"/>
+<text x="825" y="180" font-family="Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="400" text-anchor="start">R5: 60</text>
+<text x="750" y="235" font-family="Arial, sans-serif" font-size="15" fill="#172b46" font-weight="400" text-anchor="start">Rank 1</text>
+<rect x="815" y="212" width="117.5" height="34" rx="8" fill="#2563eb"/>
+<text x="825" y="235" font-family="Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="400" text-anchor="start">R6: 50</text>
+<path d="M565,292 L190,292" fill="none" stroke="#63758b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="580" y="298" font-family="Arial, sans-serif" font-size="18" fill="#0d9488" font-weight="700" text-anchor="start">R8 = 10 revisits B0 and fills rank 1</text>
+<rect x="306.5" y="212" width="23.5" height="34" rx="8" fill="#0d9488"/>
+<rect x="932.5" y="212" width="47.0" height="34" rx="8" fill="#0d9488"/>
+<text x="750" y="270" font-family="Arial, sans-serif" font-size="15" fill="#0d9488" font-weight="400" text-anchor="start">R7 = 20 fills B2 rank 1</text>
+<text x="30" y="350" font-family="Arial, sans-serif" font-size="18" fill="#172b46" font-weight="700" text-anchor="start">Final estimated R-only loads</text>
+<rect x="30" y="366" width="320" height="65" rx="8" fill="#e7f6f3"/>
+<text x="46" y="396" font-family="Arial, sans-serif" font-size="19" fill="#0d9488" font-weight="700" text-anchor="start">[100, 100]</text>
+<rect x="390" y="366" width="320" height="65" rx="8" fill="#e7f6f3"/>
+<text x="406" y="396" font-family="Arial, sans-serif" font-size="19" fill="#0d9488" font-weight="700" text-anchor="start">[80, 70]</text>
+<rect x="750" y="366" width="320" height="65" rx="8" fill="#e7f6f3"/>
+<text x="766" y="396" font-family="Arial, sans-serif" font-size="19" fill="#0d9488" font-weight="700" text-anchor="start">[60, 70]</text>
+</svg>
