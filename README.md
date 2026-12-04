@@ -284,7 +284,9 @@ measurements. Complete-model layouts are reconstructed and passed to the frozen
 FlexShard planner/runtime. Historical 910B3 NS kernel times supply compute
 durations; network, packing, and update durations are zero.
 
-Selected full Kimi-K3 results (93 layers, 896 routed experts):
+### Kimi-K3: the benefit changes with the expert layout
+
+Full Kimi-K3: 93 layers, 896 routed experts.
 
 | World size | FSDP / EP / E-FSDP | Buckets | Simulated baseline → policy, s | Reduction |
 |---:|---|---|---|---:|
@@ -300,11 +302,84 @@ keeping the original 46 expert buckets, reproduces the 1.632 s simulation.
 The busiest rank's theoretical cumulative work falls only 0.008% in this case:
 the modeled gain is predominantly in dependency scheduling.
 
-[All simulation results](docs/RESULTS.md) include the additional Kimi layouts and
-DeepSeek/Qwen at 256, 512, and 1024 devices. Qwen's exact-shape historical timing
-coverage is only 3.60%; its times mostly rely on shape extrapolation.
-DeepSeek-V4.1's 512/1024 cases replicate a 256-rank FSDP group and therefore do not
-represent strong scaling of one optimizer replica.
+### DeepSeek-V4 Flash: exposing parallel work across ordinary buckets
+
+Full Flash layout: **43 layers, 256 routed experts**, EP128, FSDP equal to world
+size, and NS10. The simulated reduction grows from **4.19% at 256 ranks** to
+**44.59% at 512 ranks** and **69.20% at 1024 ranks**.
+
+| World size | FSDP / EP / E-FSDP | Buckets | Simulated baseline → policy, ms | Reduction |
+|---:|---|---|---|---:|
+| 256 | 256 / 128 / 2 | 45 → 1 | 693.69 → 664.63 | 4.19% |
+| 512 | 512 / 128 / 4 | 45 → 14 | 629.59 → 348.88 | 44.59% |
+| 1024 | 1024 / 128 / 8 | 45 → 18 | 619.60 → 190.82 | 69.20% |
+
+**Why does the baseline stay near 600 ms as ranks increase?** Its 22 ordinary
+buckets each contain an indivisible `attention.wo_b` NS task, assigned about
+27.94 ms by the historical timing model. Those bucket peaks sum to 614.79 ms.
+More ranks can share other work, but do not split this matrix or remove the
+successive bucket dependencies. Cross-layer composition puts tasks from
+different layers into the same scheduling window, allowing more ranks to work
+on them concurrently.
+
+The difference between cumulative compute and pipeline completion makes this
+effect visible:
+
+| World size | Busiest rank's cumulative NS time: baseline → policy, ms | Pipeline completion: baseline → policy, ms | Baseline completion minus busiest-rank NS, ms |
+|---:|---|---|---:|
+| 256 | 680.94 → 664.63 | 693.69 → 664.63 | 12.75 |
+| 512 | 368.20 → 348.88 | 629.59 → 348.88 | 261.39 |
+| 1024 | 193.25 → 190.82 | 619.60 → 190.82 | 426.35 |
+
+These NS times use the same historical kernel mapping as the simulation. The
+last column is a dependency-scheduling gap, not measured network time or total
+idle time across ranks. At 1024 ranks, cumulative NS work on the busiest rank
+changes little, while the modeled pipeline gap disappears after regrouping.
+
+At 256 ranks, approximately 98.2% of theoretical NS work is already Local, so
+the original pipeline has much less of this gap. At 512/1024 ranks, finer
+E-FSDP sharding makes the expert matrices require redistribution. This also
+explains why the large-layout opportunity differs from the nearly unchanged
+8-device DeepSeek measurements in Section 5, which use E-FSDP1.
+
+### DeepSeek-V4.1 Flash: a Local-dominated layout
+
+The full text-model layout has **40 layers and 384 routed experts**. EP128 and
+E-FSDP2 are fixed; approximately 98.7% of theoretical NS work is Local.
+
+| World size | DP replicas × FSDP | EP / E-FSDP | Buckets per replica | Simulated baseline → policy, ms | Reduction |
+|---:|---|---|---|---|---:|
+| 256 | 1 × 256 | 128 / 2 | 40 → 1 | 2459.25 → 2266.11 | 7.85% |
+| 512 | 2 × 256 | 128 / 2 | 40 → 1 | 2459.25 → 2266.11 | 7.85% |
+| 1024 | 4 × 256 | 128 / 2 | 40 → 1 | 2459.25 → 2266.11 | 7.85% |
+
+The 512/1024 cases add independent DP replicas of the same FSDP256 layout, so
+per-replica optimizer time stays unchanged. Native sharding rejected FSDP512/1024
+for this configuration because the shared `w13` row dimension is not divisible.
+The accepted layouts therefore test replication rather than strong scaling.
+
+### Qwen3-235B-A22B: an additional scheduling case
+
+Full layout: **94 layers, 128 routed experts**, EP128, NS5, and an external Muon
+baseline recipe. Exact-shape historical timing coverage is only **3.60% by
+theoretical cost**; most durations below rely on shape extrapolation.
+
+| World size | FSDP / EP / E-FSDP | Buckets | Simulated baseline → policy, ms | Reduction |
+|---:|---|---|---|---:|
+| 256 | 256 / 128 / 2 | 96 → 30 | 761.28 → 181.26 | 76.19% |
+| 512 | 512 / 128 / 4 | 96 → 37 | 759.04 → 99.01 | 86.96% |
+| 1024 | 1024 / 128 / 8 | 96 → 25 | 759.04 → 58.05 | 92.35% |
+
+The busiest rank's cumulative theoretical FLOPs are unchanged in all three
+Qwen layouts. The simulated improvement again comes from removing phase-level
+serialization, rather than reducing the amount of NS computation.
+
+Across these layouts, the clearest opportunity is **work that is balanced over
+the whole optimizer step but poorly aligned across successive buckets**.
+DeepSeek's historical same-shape timing coverage is approximately 100% by cost;
+actual multi-node communication and packing remain to be measured for all rows.
+See [all simulation results and resource costs](docs/RESULTS.md) and the
+[per-layout data](results/multimodel-simulation.csv).
 
 ## 7. Costs and open questions
 
