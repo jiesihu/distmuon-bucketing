@@ -2,6 +2,15 @@
 
 Prepared on 2026-12-04 from the archived automatic-bucketing experiments.
 
+## License history
+
+On 2026-12-08, the repository license was changed to the custom
+[DistMuon Bucketing Noncommercial No-Redistribution License 1.0](LICENSE).
+The code, measurements, and captured plans were not changed by this update.
+Versions through `bf59667a08d6266eea1f395f0176428c1de291b8` were published under
+BSD-3-Clause; existing grants remain in effect. The earlier license text is
+preserved in [LICENSES/BSD-3-Clause-legacy.txt](LICENSES/BSD-3-Clause-legacy.txt).
+
 ## Algorithm identity
 
 - R-only first-fit helper: experiment revision18, `redistributed_ffd.py`.

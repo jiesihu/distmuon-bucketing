@@ -1,21 +1,64 @@
-BSD 3-Clause License
+DistMuon Bucketing Noncommercial No-Redistribution License 1.0
 
 Copyright (c) 2026, jiesihu and contributors
 All rights reserved.
 
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
+1. Scope
 
-1. Redistributions of source code must retain the above copyright notice, this
-   list of conditions and the following disclaimer.
+This license applies to original code, documentation, figures, and data in this
+repository to the extent that the copyright holders have the right to license
+them. Third-party material remains subject to its own license. This license
+does not replace or restrict rights already granted for earlier versions.
 
-2. Redistributions in binary form must reproduce the above copyright notice,
-   this list of conditions and the following disclaimer in the documentation
-   and/or other materials provided with the distribution.
+2. Permitted use
 
-3. Neither the name of the copyright holder nor the names of its contributors
-   may be used to endorse or promote products derived from this software
-   without specific prior written permission.
+Subject to the conditions below, you may download, copy, execute, and modify
+the covered material solely for personal study, education, or noncommercial
+research. Copies and modifications must remain for your own use or internal
+use within a single legal entity, and must retain this license and applicable
+copyright notices. No right to sublicense is granted.
+
+3. Commercial use prohibited
+
+Without prior written permission from the relevant copyright holders, you may
+not use the covered material, in whole or in part, for commercial purposes.
+Commercial purposes include selling or licensing it, incorporating it into
+commercial products or services, providing paid access or consulting based on
+it, and using it in business operations, commercial model training, or other
+activities directed toward commercial advantage or monetary compensation.
+
+4. Redistribution prohibited
+
+Without prior written permission from the relevant copyright holders, you may
+not redistribute, publish, sublicense, sell, transfer, mirror, upload, or
+otherwise make the covered material available to third parties, in whole or
+in part, whether in original, modified, adapted, source, or binary form.
+This restriction applies even when the redistribution is noncommercial or
+includes attribution. Sharing a link to the original repository is permitted.
+
+5. Existing rights and platform terms
+
+This license does not limit rights that cannot be restricted under applicable
+law, rights granted under separate third-party licenses, or rights granted by
+the copyright holders to GitHub and its users under GitHub's applicable terms
+of service, including viewing and forking a public repository within GitHub.
+
+Versions through commit bf59667a08d6266eea1f395f0176428c1de291b8 were published
+under BSD-3-Clause. Rights already granted under that license remain in effect
+for the material covered by those grants. Its text is preserved in
+LICENSES/BSD-3-Clause-legacy.txt. Receiving the same material in this version
+does not revoke those earlier grants.
+
+6. Additional permission and termination
+
+Requests for commercial use or redistribution may be submitted to jiesihu
+through https://github.com/jiesihu/distmuon-bucketing/issues. Permission must
+be obtained in writing before the requested use begins.
+
+Permissions granted by this license terminate if you violate its conditions.
+Termination does not affect rights independently available under section 5.
+
+7. Disclaimer
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
 AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE

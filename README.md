@@ -2,6 +2,8 @@
 
 **An experimental, device-agnostic bucket-composition policy for distributed Muon.**
 
+**License:** [Noncommercial use; no redistribution without written permission](LICENSE).
+
 The bucket recipe determines which Newton–Schulz (NS) tasks are available to the
 within-bucket placement planner. This project explores automatic recipes that
 expose more useful parallel work while keeping the existing NS matrix boundaries,
@@ -430,6 +432,16 @@ requiring per-device calibration.
 
 ## License
 
-Original code, documentation, and figures in this repository are distributed
-under [BSD-3-Clause](LICENSE). TorchTitan source is not vendored; its own license
-applies when using it as a backend.
+Original code, documentation, figures, and data are provided under the
+[DistMuon Bucketing Noncommercial No-Redistribution License 1.0](LICENSE).
+It permits personal study, education, and noncommercial research, including
+internal modifications. Commercial use and redistribution of original or
+modified material require prior written permission. Please share a link to
+this repository rather than republishing its contents.
+
+This is a source-available project under a custom restrictive license.
+GitHub's applicable platform permissions, including viewing and forking within
+GitHub, remain in effect. Versions through commit `bf59667` were published under
+[BSD-3-Clause](LICENSES/BSD-3-Clause-legacy.txt); the permissions already granted
+for that material remain in effect. TorchTitan source is not vendored; its own
+license applies when using it as a backend.
